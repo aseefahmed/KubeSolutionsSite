@@ -265,12 +265,12 @@ export function MegaMenu({ isOpen, onClose }: MegaMenuProps) {
               </div>
               <div className="flex flex-wrap gap-3">
                 <a href="#contact" onClick={onClose} data-testid="link-megamenu-schedule-demo">
-                  <button className="px-6 py-2.5 bg-primary text-primary-foreground rounded-md font-semibold hover-elevate active-elevate-2 border border-primary-border">
+                  <button className="px-6 py-2.5 bg-primary text-primary-foreground rounded-md font-semibold hover-elevate active-elevate-2 border border-primary-border" data-testid="button-megamenu-schedule-demo">
                     Schedule Demo
                   </button>
                 </a>
                 <a href="#contact" onClick={onClose} data-testid="link-megamenu-contact-sales">
-                  <button className="px-6 py-2.5 bg-background border border-border text-foreground rounded-md font-semibold hover-elevate active-elevate-2">
+                  <button className="px-6 py-2.5 bg-background border border-border text-foreground rounded-md font-semibold hover-elevate active-elevate-2" data-testid="button-megamenu-contact-sales">
                     Contact Sales
                   </button>
                 </a>

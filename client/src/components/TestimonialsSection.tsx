@@ -1,6 +1,5 @@
-import { Star, Quote } from "lucide-react";
+import { Star, Quote, Container, Cloud, Server, Database, Network, Zap } from "lucide-react";
 import { Card } from "@/components/ui/card";
-import { SiDocker, SiKubernetes, SiAmazonaws, SiMicrosoft, SiGoogle, SiIbm } from "react-icons/si";
 
 const testimonials = [
   {
@@ -27,12 +26,12 @@ const testimonials = [
 ];
 
 const trustedBy = [
-  { icon: SiDocker, name: "Docker" },
-  { icon: SiKubernetes, name: "Kubernetes" },
-  { icon: SiAmazonaws, name: "AWS" },
-  { icon: SiMicrosoft, name: "Azure" },
-  { icon: SiGoogle, name: "Google Cloud" },
-  { icon: SiIbm, name: "IBM Cloud" }
+  { icon: Container, name: "Docker" },
+  { icon: Network, name: "Kubernetes" },
+  { icon: Cloud, name: "AWS" },
+  { icon: Server, name: "Azure" },
+  { icon: Database, name: "Google Cloud" },
+  { icon: Zap, name: "Cloud Platform" }
 ];
 
 export function TestimonialsSection() {

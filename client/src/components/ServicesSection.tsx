@@ -70,7 +70,7 @@ export function ServicesSection() {
               </div>
 
               <a href="#contact" data-testid={`link-learn-more-${index}`}>
-                <button className="text-sm font-semibold text-primary hover:text-primary/80 transition-colors flex items-center gap-1 group/link">
+                <button className="text-sm font-semibold text-primary hover:text-primary/80 transition-colors flex items-center gap-1 group/link" data-testid={`button-learn-more-${index}`}>
                   Learn more
                   <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
                 </button>
@@ -83,7 +83,7 @@ export function ServicesSection() {
         <div className="text-center mt-16">
           <p className="text-muted-foreground mb-4">Need a custom solution?</p>
           <a href="#contact" data-testid="link-custom-solution">
-            <button className="px-8 py-3 bg-primary text-primary-foreground rounded-md font-semibold hover-elevate active-elevate-2 border border-primary-border">
+            <button className="px-8 py-3 bg-primary text-primary-foreground rounded-md font-semibold hover-elevate active-elevate-2 border border-primary-border" data-testid="button-custom-solution">
               Talk to an Expert
             </button>
           </a>

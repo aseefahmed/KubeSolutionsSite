@@ -207,7 +207,8 @@ export function ContactSection() {
                         <FormControl>
                           <Input 
                             placeholder="Your Company" 
-                            {...field} 
+                            {...field}
+                            value={field.value || ""}
                             data-testid="input-company"
                           />
                         </FormControl>

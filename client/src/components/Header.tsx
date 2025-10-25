@@ -56,12 +56,12 @@ export function Header() {
           <div className="hidden lg:flex items-center gap-4">
             <ThemeToggle />
             <a href="#contact" data-testid="link-contact-header">
-              <Button variant="ghost">
+              <Button variant="ghost" data-testid="button-contact-header">
                 Contact
               </Button>
             </a>
             <a href="#contact" data-testid="link-get-started-header">
-              <Button>
+              <Button data-testid="button-get-started-header">
                 Get Started
               </Button>
             </a>
@@ -99,7 +99,7 @@ export function Header() {
               </a>
               <div className="pt-4 border-t border-border">
                 <a href="#contact" data-testid="link-mobile-get-started-cta">
-                  <Button className="w-full" onClick={() => setMobileMenuOpen(false)}>
+                  <Button className="w-full" data-testid="button-mobile-get-started" onClick={() => setMobileMenuOpen(false)}>
                     Get Started
                   </Button>
                 </a>

@@ -36,13 +36,13 @@ export function HeroSection() {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
               <a href="#contact" data-testid="link-hero-get-started">
-                <Button size="lg" className="text-base px-8">
+                <Button size="lg" className="text-base px-8" data-testid="button-hero-get-started">
                   Get Started
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
               </a>
               <a href="#solutions" data-testid="link-hero-view-solutions">
-                <Button size="lg" variant="outline" className="text-base px-8">
+                <Button size="lg" variant="outline" className="text-base px-8" data-testid="button-hero-view-solutions">
                   View Solutions
                 </Button>
               </a>
